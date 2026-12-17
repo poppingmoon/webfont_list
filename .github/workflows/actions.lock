@@ -5,10 +5,10 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'subosito/flutter-action@v2.23.0'
+        - 'subosito/flutter-action@v2.24.0'
     '.github/workflows/update.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'subosito/flutter-action@v2.23.0'
+        - 'subosito/flutter-action@v2.24.0'
 dependencies:
     'actions/cache@v5':
         ref: 'v5'
@@ -20,9 +20,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'subosito/flutter-action@v2.23.0':
-        ref: 'v2.23.0'
-        commit: 'sha1-1a449444c387b1966244ae4d4f8c696479add0b2'
+    'subosito/flutter-action@v2.24.0':
+        ref: 'v2.24.0'
+        commit: 'sha1-65e5822761c45b7f5db6a348c78e39e77e3ff2dc'
         owner_id: 73028
         repo_id: 202116560
         uses:
